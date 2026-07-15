@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biyografim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Arka Planda Süzülen Renkli Baloncuklar -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <main class="card">
+    <!-- Profil Bölümü -->
+    <header class="profile">
+      <div class="avatar-container">
+        <img src="profil.jpg.png" alt="Profil Fotoğrafı 1" class="avatar">
+        <img src="profil1.png" alt="Profil Fotoğrafı 2" class="avatar">
+        <img src="profil2.png" alt="Profil Fotoğrafı 3" class="avatar">
+      </div>
+      <h1 class="name">Ömür Kömürcü</h1>
+      <p class="tagline">Geliştirici & Tasarım Sevdalısı 🚀</p>
+    </header>
+
+    <!-- Hakkımda -->
+    <section class="section">
+      <h2>Hakkımda</h2>
+      <p>
+        Merhaba! Ben Ömür Kömürcü... 13 Aralık 2006 tarihinde İstanbul Küçükçekmece'de dünyaya geldim. Samsunlu iri yarı ve Samsun'un ilk Homoseksüel PASİF bireyi benim. Boyum 180 cm, kilom ise 105. Oyun oynamayı, tarih konuşmayı, kahpeliği ve küçük kızları severim. Şu anda Bağcılar Güneşli'de yaşıyorum ve Kazım Bey'in parasını yiyorum.
+
+      </p>
+    </section>
+
+    <!-- İlgi Alanları / Yetenekler -->
+    <section class="section">
+      <h2>İlgi Alanları</h2>
+      <div class="badges">
+        <span class="badge">Küçük kız çocukları</span>
+        <span class="badge">Oyunlar</span>
+        <span class="badge">Dişi hayvanlar</span>
+        <span class="badge">Kazım Bey parası yemek</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Müzik -->
+  <audio id="bg-music" loop>
+    <source src="muzik.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Resim Büyütme Ekranı (Modal) -->
+  <div id="lightbox" class="lightbox">
+    <span id="lightbox-close" class="lightbox-close">&times;</span>
+    <img id="lightbox-img" class="lightbox-content" src="" alt="Büyütülmüş Görsel">
+    <div id="lightbox-caption" class="lightbox-caption"></div>
+  </div>
+
+  <!-- Script En Alta Alındı -->
+  <script src="script.js"></script>
+</body>
+</html>
